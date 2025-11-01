@@ -1,0 +1,16 @@
+:root{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial}
+body{margin:0;background:#f3f4f6;color:#111}
+.container{max-width:880px;margin:28px auto;padding:20px;background:#fff;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+h1{margin:0 0 14px;font-size:20px}
+.controls{display:grid;gap:12px}
+.modes{display:flex;gap:8px;margin-bottom:8px}
+.mode{padding:8px 12px;border-radius:8px;border:1px solid #ddd;background:#fff;cursor:pointer}
+.mode.active{background:#0047ff;color:#fff}
+.panel{display:flex;gap:8px;align-items:center}
+.panel input[type="text"]{flex:1;padding:8px;border:1px solid #ddd;border-radius:8px}
+.session-controls{display:flex;gap:8px;margin-top:6px}
+button{padding:8px 12px;border-radius:8px;border:none;background:#0b74de;color:#fff;cursor:pointer}
+button[disabled]{opacity:.5;cursor:not-allowed}
+.viewer{margin-top:16px}
+video{width:100%;height:auto;border-radius:8px;background:#000}
+.log{margin-top:12px;padding:10px;background:#f9fafb;border:1px solid #eee;border-radius:8px;font-family:monospace;font-size:13px;height:110px;overflow:auto}
